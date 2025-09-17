@@ -1,0 +1,348 @@
+/* --- [Theme ใหม่] RiderNews Modern Dark (ฉบับแก้ไขสมบูรณ์) --- */
+
+/* ฟอนต์ และ รีเซ็ต */
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Prompt', 'Segoe UI', Tahoma, Verdana, sans-serif;
+}
+
+/* --- พื้นหลังวิดีโอและ Overlay --- */
+#bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -2;
+  filter: brightness(0.5) blur(2px);
+}
+
+body::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(10, 15, 25, 0.5);
+    z-index: -1;
+}
+
+body {
+  position: relative;
+  color: #f0f0f0;
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+/* --- Header --- */
+header {
+  width: 100%;
+  background-color: rgba(26, 29, 36, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: white;
+  padding: 15px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+  z-index: 100;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.logo h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  text-shadow: 0 0 10px rgba(0, 194, 255, 0.5);
+  color: #fff;
+}
+
+/* --- User info ขวาบน --- */
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.header-profile {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #00c2ff;
+  transition: all 0.3s ease;
+  box-shadow: 0 0 15px rgba(0, 194, 255, 0.5);
+}
+.user-info a img:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgba(0, 194, 255, 0.8);
+}
+.user-info span {
+  font-weight: 600;
+  color: #f0f0f0;
+  white-space: nowrap;
+}
+
+.btn-logout {
+  text-decoration: none;
+  color: #ff5555;
+  background-color: transparent;
+  border: 1px solid #ff5555;
+  padding: 6px 12px;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.btn-logout:hover {
+  background-color: #ff5555;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* --- ส่วนของกระดิ่งแจ้งเตือน --- */
+.notification-bell {
+    position: relative;
+    cursor: pointer;
+    font-size: 1.3rem;
+    color: #cbd5e1;
+    transition: color 0.3s ease;
+}
+.notification-bell:hover { color: #fff; }
+
+.notification-count {
+    position: absolute;
+    top: -6px;
+    right: -8px;
+    background-color: #ef4444;
+    color: white;
+    border-radius: 50%;
+    padding: 2px 6px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    border: 2px solid #1f2937; 
+}
+
+.notification-dropdown {
+    display: none;
+    position: absolute;
+    top: 180%;
+    right: -10px;
+    width: 350px;
+    max-height: 400px;
+    overflow-y: auto;
+    background-color: #2d3748;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    z-index: 1001; 
+}
+.notification-dropdown.active { display: block; }
+
+.notification-item {
+    display: block;
+    padding: 12px 15px;
+    border-bottom: 1px solid #4a5568;
+    color: #e0e0e0;
+    text-decoration: none;
+    font-size: 0.9rem;
+    white-space: normal;
+    word-wrap: break-word;
+}
+.notification-item:last-child { border-bottom: none; }
+.notification-item:hover { background-color: #4a5568; }
+.notification-item.unread { background-color: #374151; font-weight: 600; }
+.notification-item small { display: block; color: #9ca3af; margin-top: 4px; font-size: 0.75rem; font-weight: 400; }
+
+/* --- ปุ่ม Call to Action หลัก --- */
+.main-actions {
+    text-align: center;
+    padding: 30px 20px;
+    width: 100%;
+    position: relative;
+    z-index: 1;
+}
+.btn-thread {
+    display: inline-block;
+    padding: 12px 30px;
+    background-image: linear-gradient(45deg, #00c2ff, #00aaff);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    border: none;
+    box-shadow: 0 5px 20px rgba(0, 194, 255, 0.4);
+}
+.btn-thread:hover {
+    transform: translateY(-3px) scale(1.05);
+    box-shadow: 0 8px 25px rgba(0, 194, 255, 0.6);
+}
+
+/* --- Card --- */
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 15px 10px 20px 10px;
+  gap: 30px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+.card {
+  background-color: rgba(42, 46, 57, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+  width: 280px;
+  text-align: center;
+  text-decoration: none;
+}
+.card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(0, 194, 255, 0.8);
+  box-shadow: 0 0 30px rgba(0, 194, 255, 0.5);
+  background-color: rgba(52, 56, 67, 0.8);
+}
+.card img {
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+  padding: 10px;
+  filter: grayscale(30%);
+  transition: filter 0.3s ease;
+}
+.card:hover img { filter: grayscale(0%); }
+.card h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 15px 0;
+  color: #f0f0f0;
+  background-color: rgba(0,0,0,0.2);
+  padding: 10px 0;
+}
+
+/* --- Footer --- */
+footer {
+  width: 100%;
+  background-color: rgba(26, 29, 36, 0.7);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  color: rgba(255, 255, 255, 0.7);
+  text-align: center;
+  padding: 20px 0;
+  margin-top: auto;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  position: relative;
+  z-index: 1;
+}
+
+/* --- ปุ่ม Admin Panel --- */
+.btn-admin-simple {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 8px 16px;
+    font-family: 'Prompt', sans-serif;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #ffffff;
+    text-decoration: none;
+    background-color: #4f46e5;
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease-in-out;
+}
+.btn-admin-simple:hover {
+    background-color: #4338ca;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+.btn-admin-simple:active {
+    transform: translateY(0);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* --- [แก้ไข] Responsive ทั้งหมด --- */
+
+/* สำหรับหน้าจอขนาดกลาง (<= 768px) เช่น แท็บเล็ต */
+@media(max-width: 768px) {
+    body {
+        padding: 0;
+    }
+    .header-container, .grid, .main-actions {
+        width: 100%;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    .logo h1 {
+        font-size: 2rem;
+    }
+    .user-info {
+        gap: 15px;
+    }
+    .header-profile {
+        width: 40px;
+        height: 40px;
+    }
+    .btn-thread {
+        font-size: 1rem;
+    }
+    .grid {
+        gap: 20px;
+    }
+}
+
+/* สำหรับหน้าจอขนาดเล็ก (<= 600px) เช่น มือถือ */
+@media(max-width: 600px) {
+    .header-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .grid {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .card {
+        width: 90%;
+    }
+
+    .btn-thread {
+        width: 90%;
+        padding: 12px 0;
+    }
+
+    /* [แก้ไข] จัดตำแหน่ง Dropdown ให้อยู่กลางหน้าจอ */
+    .notification-dropdown {
+        right: 50%; /* ย้ายขอบขวาของ dropdown มาที่กลางจอ */
+        transform: translateX(50%); /* ย้าย dropdown กลับมาทางซ้าย 50% ของความกว้างตัวเอง */
+        width: 95vw; /* กำหนดความกว้างเกือบเต็มจอ */
+    }
+}

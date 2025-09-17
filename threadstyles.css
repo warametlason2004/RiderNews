@@ -1,0 +1,168 @@
+/* --- [Theme: Clean & Bright] - Unified Forum Styles (Flat with Author Highlight) --- */
+
+/* --- [Global] ฟอนต์ และ พื้นหลัง --- */
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@400;500;600;700&display=swap');
+
+body {
+    font-family: 'Prompt', sans-serif;
+    background-color: #f4f6f9;
+    color: #4a5568;
+    margin: 0;
+    padding: 20px;
+}
+
+/* --- [Layout] Container หลัก --- */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e2e8f0;
+}
+
+/* --- [Components] ปุ่มที่ใช้ร่วมกัน --- */
+.button-bar { display: flex; justify-content: space-between; align-items: center; gap: 15px; margin-bottom: 25px; }
+.btn-primary { display: inline-block; text-decoration: none; background-image: linear-gradient(45deg, #ffa600, #ff8c00); color: #fff; padding: 10px 20px; border: none; border-radius: 8px; font-weight: 700; font-size: 1rem; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 4px 15px rgba(255, 140, 0, 0.3); }
+.btn-primary:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(255, 140, 0, 0.4); }
+.btn-secondary { display: inline-block; text-decoration: none; background-color: transparent; border: 1px solid #ff8c00; color: #ff8c00; padding: 10px 20px; border-radius: 8px; font-weight: 600; transition: all 0.3s ease; }
+.btn-secondary:hover { background-color: rgba(255, 140, 0, 0.1); color: #e67e00; }
+
+/* --- [Components] ฟอร์ม --- */
+form { display: flex; flex-direction: column; gap: 15px; }
+.comments-section h3, .comment-form-section h3 { text-align: left; color: #2d3748; font-size: 1.5rem; font-weight: 700; margin-bottom: 20px; }
+form label { font-weight: 600; color: #2d3748; margin-bottom: -5px; }
+form input[type="text"], form textarea { width: 100%; padding: 14px; border-radius: 8px; border: 1px solid #cbd5e0; font-size: 16px; background-color: #fdfdff; color: #2d3748; transition: all 0.3s ease; box-sizing: border-box; }
+form input[type="text"]:focus, form textarea:focus { outline: none; border-color: #ff8c00; box-shadow: 0 0 0 3px rgba(255, 140, 0, 0.15); }
+form .btn-primary { margin-top: 10px; align-self: flex-start; }
+.error-message { background-color: #fff5f5; color: #c53030; border: 1px solid #fc8181; border-left: 5px solid #c53030; padding: 15px; margin-bottom: 20px; border-radius: 8px; font-weight: 600; }
+.separator { border: none; border-top: 1px solid #e2e8f0; margin: 30px 0; }
+
+/* --- [Page Specific] ส่วนแสดงกระทู้และคอมเมนต์ --- */
+.thread-list {
+    display: flex;
+    flex-direction: column;
+    gap: 30px; /* [แก้ไข] เพิ่มระยะห่างเป็น 25px */
+}
+
+.thread, .comment {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    padding: 20px;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+.thread:hover {
+    transform: translateY(-4px);
+    border-color: #ffa600;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.07);
+}
+
+.thread-header { display: flex; align-items: center; gap: 12px; margin-bottom: 15px; }
+.thread-profile { width: 45px; height: 45px; border-radius: 50%; object-fit: cover; border: 2px solid #ffa600; }
+.thread-info span { display: block; line-height: 1.4; }
+.thread-info .username { font-weight: 700; color: #2d3748; display: flex; align-items: center; gap: 8px; }
+
+/* --- [ใหม่] สไตล์สำหรับแท็ก "ผู้เขียน" --- */
+.author-tag {
+    background-color: #ff8c00;
+    color: #fff;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.thread-info .timestamp { font-size: 0.8rem; color: #718096; }
+.thread-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 10px;
+}
+.comment-content p { line-height: 1.6; word-break: break-word; }
+.reply-to-info { padding: 8px 15px; margin-top: -5px; margin-bottom: 15px; background-color: #f4f6f9; border-left: 3px solid #ffc97a; border-radius: 4px; }
+.reply-to-info p { margin: 0; font-size: 0.9rem; color: #718096; }
+.reply-to-info p strong { color: #2d3748; font-weight: 600; }
+
+.thread-actions { margin-top: 20px; padding-top: 15px; border-top: 1px solid #e2e8f0; display: flex; gap: 15px; align-items: center; }
+.action-link { font-size: 0.9rem; text-decoration: none; font-weight: 600; transition: color 0.3s ease; }
+.reply-link, .view-link { color: #e67e00; }
+.reply-link:hover, .view-link:hover { color: #000; }
+.delete-link { color: #c53030; }
+.delete-link:hover { color: #9b2c2c; }
+
+/* --- [แก้ไข] สไตล์สำหรับ Live Search (ดีไซน์ใหม่) --- */
+.search-container {
+    position: relative;
+    margin-bottom: 25px;
+}
+#thread-search {
+    width: 100%;
+    padding: 14px 40px;
+    border-radius: 50px;
+    border: 1px solid #e2e8f0;
+    font-size: 1rem;
+    font-family: 'Prompt', sans-serif;
+    box-sizing: border-box;
+    transition: all 0.3s ease;
+}
+#thread-search:focus {
+    outline: none;
+    border-color: #ffa600;
+    box-shadow: 0 0 0 4px rgba(255, 166, 0, 0.2);
+}
+.search-icon {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #9ca3af;
+}
+.search-clear-btn {
+    display: none;
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    color: #9ca3af;
+    cursor: pointer;
+}
+.search-results-dropdown {
+    display: none;
+    position: absolute;
+    top: calc(100% + 5px);
+    left: 0;
+    right: 0;
+    background-color: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    z-index: 100;
+    max-height: 300px;
+    overflow-y: auto;
+}
+.result-item {
+    display: block;
+    padding: 12px 15px;
+    color: #4a5568;
+    text-decoration: none;
+    border-bottom: 1px solid #f1f5f9;
+}
+.result-item:last-child { border-bottom: none; }
+.result-item:hover { background-color: #f8fafc; color: #000; }
+.result-item.no-result { color: #718096; cursor: default; }
+
+/* --- Responsive --- */
+@media(max-width: 600px) {
+    body { padding: 10px; }
+    .container { padding: 15px; }
+}
+

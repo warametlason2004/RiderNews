@@ -1,0 +1,205 @@
+/* --- [Theme: Clean & Bright] - Account Settings Page Styles --- */
+
+/* --- Global Styles --- */
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@400;600;700&display=swap');
+
+body {
+    font-family: 'Prompt', sans-serif;
+    background-color: #f4f6f9;
+    color: #4a5568;
+    margin: 0;
+    padding: 1px;
+}
+
+/* --- Layout --- */
+.container {
+    width: 90%;
+    max-width: 600px;
+    margin: auto;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e2e8f0;
+}
+
+h2 {
+    text-align: center;
+    color: #2d3748;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+/* --- Buttons --- */
+.button-bar {
+    display: flex;
+    justify-content: flex-start;
+    margin-bottom: 20px;
+}
+
+.btn-secondary {
+    display: inline-block;
+    text-decoration: none;
+    background-color: transparent;
+    border: 1px solid #ff8c00;
+    color: #ff8c00;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+.btn-secondary:hover {
+    background-color: rgba(255, 140, 0, 0.1);
+    color: #e67e00;
+}
+
+.btn-primary {
+    display: inline-block;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-family: 'Prompt', sans-serif;
+    font-size: 1rem;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    background-image: linear-gradient(45deg, #ffa600, #ff8c00);
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(255, 140, 0, 0.3);
+}
+.btn-primary:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(255, 140, 0, 0.4);
+}
+
+.btn-danger {
+    display: inline-block;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+    font-family: 'Prompt', sans-serif;
+    font-size: 1rem;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+    background-image: linear-gradient(45deg, #ef4444, #dc2626);
+    color: #fff;
+    box-shadow: 0 4px 15px rgba(239, 68, 68, 0.3);
+}
+.btn-danger:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(239, 68, 68, 0.4);
+}
+
+/* --- Form Elements --- */
+.form-section {
+    margin-top: 35px;
+    padding-top: 35px;
+    border-top: 1px solid #e2e8f0;
+}
+.form-section:first-of-type {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: none;
+}
+.form-section h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 20px;
+}
+.form-group {
+    margin-bottom: 20px;
+}
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+.form-group input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e0;
+    font-size: 1rem;
+    font-family: 'Prompt', sans-serif;
+    box-sizing: border-box;
+}
+.form-group input[type="password"]:focus {
+    outline: none;
+    border-color: #ff8c00;
+    box-shadow: 0 0 0 3px rgba(255, 140, 0, 0.15);
+}
+
+hr.separator {
+    border: none;
+    border-top: 1px solid #e2e8f0;
+    margin: 40px 0;
+}
+
+.delete-account-section p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+    color: #4a5568;
+}
+
+/* --- Alerts (Success/Error Messages) --- */
+.alert {
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    border-width: 1px;
+    border-style: solid;
+    font-weight: 600;
+}
+.alert.success {
+    background-color: #f0fdf4;
+    color: #15803d;
+    border-color: #a7f3d0;
+}
+.alert.error {
+    background-color: #fff5f5;
+    color: #c53030;
+    border-color: #fc8181;
+}
+
+
+/* --- [เพิ่มเติม] สไตล์สำหรับส่วนยืนยันการลบบัญชี --- */
+.confirmation-text-box {
+    background-color: #f4f6f9;
+    border: 1px dashed #cbd5e0;
+    border-radius: 8px;
+    padding: 10px 15px;
+    text-align: center;
+    font-weight: 600;
+    color: #4a5568;
+    margin-bottom: 20px;
+    user-select: none; /* ป้องกันการลาก copy โดยไม่ตั้งใจ */
+}
+
+.form-group input[type="text"] {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e0;
+    font-size: 1rem;
+    font-family: 'Prompt', sans-serif;
+    box-sizing: border-box;
+}
+
+.form-group input[type="text"]:focus {
+    outline: none;
+    border-color: #ff8c00;
+    box-shadow: 0 0 0 3px rgba(255, 140, 0, 0.15);
+}
+
+.btn-danger:disabled {
+    background-image: none;
+    background-color: #d1d5db;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+}

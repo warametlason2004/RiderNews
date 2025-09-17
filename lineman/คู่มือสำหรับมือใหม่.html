@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>คู่มือสมัคร Shopee Rider</title>
+  <link rel="stylesheet" href="stylesคู่มือ.css" />
+</head>
+<body>
+  <!-- ปุ่ม hamburger menu -->
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+  <nav class="navbar" id="navMenu"> 
+    <ul> 
+      <li><a href="พบเจอปัญหาแก้อย่างไร.html">ปัญหาแก้อย่างไร</a></li>
+      <li><a href="ข้อควรระวัง มิจฉาชีพ.html">ข้อควรระวัง</a></li>
+      <li><a href="ช่วงเวลาโบนัส.html">ช่วงเวลาโบนัส</a></li>
+      <li><a href="โซนวิ่งงาน.html">โซนวิ่งงาน</a></li>
+      <li><a href="../index.php">กลับหน้าหลัก</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+    <h1 id="title">คู่มือสำหรับมือใหม่ Lineman Rider</h1>
+
+    <h2 id="section1-title">✅ คุณสมบัติ / เอกสารที่ต้องใช้</h2>
+    <ul id="requirements">
+      <li>อายุตั้งแต่ 16 ปีขึ้นไป</li>
+      <li>ไม่มีประวัติอาชญากรรม</li>
+      <li>มีโทรศัพท์สมาร์ทโฟน</li>
+      <li>มีรถจักรยานยนต์พร้อมเอกสาร ได้แก่ ใบขับขี่, ทะเบียนรถ, พ.ร.บ.<br />หากไม่ใช่รถตนเอง ต้องมีเอกสารยินยอมเจ้าของรถ</li>
+      <li>บัตรประชาชน, สมุดบัญชีธนาคาร (ชื่อ-สกุลตรงกับบัญชี)</li>
+    </ul>
+
+    <h2 id="section2-title">📝 ขั้นตอนการสมัคร</h2>
+    <ul id="steps">
+      <li>ดาวน์โหลดแอป lineman rider  มีเฉพาะ Android </li>
+      <li>สมัครผ่านแอป กรอกเบอร์โทร รับ OTP ยืนยันตัวตน</li>
+      <li>อัปโหลดเอกสารตามที่กำหนด เช่น เอกสารส่วนตัว เอกสารรถ เอกสารธนาคาร และรูปเซลฟี่พร้อมบัตรประชาชนหรือใบขับขี่ </li>
+      <li>สั่งซื้อ ชุดอุปกรณ์ไรเดอร์ (เสื้อ, กล่องส่งอาหาร) หรือไม่มีก็ได้แต่จะไม่ได้รับโบนัสและอินเซฟจากแอป</li>
+      <li>ดูวิดีโออบรม และทำข้อสอบ  เพื่อผ่านการรับรองความรู้ก่อนเริ่มทำงาน </li>
+      <li>ถ่ายรูปโปรไฟล์ให้ใบหน้าเห็นชัดเจน (ไม่ใส่หมวก, หน้ากากอนามัยหรือแว่นตาปิดใบหน้า) แล้วอัปโหลดในแอป /li>
+      <li>รอทีม lineman ตรวจสอบเอกสาร ภายใน 30 วัน จากนั้นจะเปิดระบบให้เริ่มรับงานได้ </li>
+    </ul>
+
+    <div class="center highlight" id="note">
+      เมื่อผ่านการตรวจสอบแล้ว ระบบจะแจ้งผลรับงานในแอป Lineman Rider ได้ทันที 
+    </div>
+
+    <div class="center">
+      <a href="../lineman/linemanindex.html" class="apply-button" target="_blank">สมัครตอนนี้</a>
+    </div>
+  </div>
+  
+  <div class="container">
+  <h2>🍽 ขั้นตอนการรับอาหาร</h2>
+  <ul>
+    <li>รับงาน ➝ ไปร้าน ➝ รับอาหาร ➝ ส่งถึงลูกค้า ➝ กดส่งสำเร็จ ➝ รับงานใหม่</li>
+  </ul>
+
+     <!-- ปุ่ม dropdown -->
+  <button class="dropdown-btn" onclick="toggleDropdown1()">ดูภาพตัวอย่างขั้นตอน ⬇</button>
+
+  <!-- เนื้อหา dropdown (หลายรูป) -->
+  <div class="dropdown-content" id="dropdown1" >
+    <div class="image-gallery">
+      <img src="image/u ei ah.gif" alt="ไปร้าน" class="dropdown-image">
+      <img src="image/u ei ah.gif" alt="รับอาหาร" class="dropdown-image">
+      <img src="image/u ei ah.gif" alt="ส่งลูกค้า" class="dropdown-image">
+    </div>
+  </div>
+
+  
+  <h2>📦 ขั้นตอนการรับพัสดุ/เอกสารด่วน</h2>
+  <ul>
+    <li>รับงาน ➝ ไปหาผู้ส่ง➝ รับพัสดุ ➝ ส่งถึงลูกค้า ➝ กดส่งสำเร็จ ➝ รับงานใหม่</li>
+  </ul>
+
+     <!-- ปุ่ม dropdown -->
+  <button class="dropdown-btn" onclick="toggleDropdown2()">ดูภาพตัวอย่างขั้นตอน ⬇</button>
+
+  <!-- เนื้อหา dropdown (หลายรูป) -->
+  <div class="dropdown-content" id="dropdown2">
+    <div class="image-gallery">
+      <img src="image/u ei ah.gif" alt="ไปร้าน" class="dropdown-image">
+      <img src="image/u ei ah.gif" alt="รับอาหาร" class="dropdown-image">
+      <img src="image/u ei ah.gif" alt="ส่งลูกค้า" class="dropdown-image">
+    </div>
+  </div>
+
+  <h2>🛒 ขั้นตอนการส่งอาหาร(Mart) </h2>
+  <ul>
+    <li>รับงาน ➝ ไปร้าน ➝ รับอาหาร(บางร้านเดินหาของเอง) ➝ ส่งถึงลูกค้า ➝ กดส่งสำเร็จ ➝ รับงานใหม่</li>
+  </ul>
+
+     <!-- ปุ่ม dropdown -->
+  <button class="dropdown-btn" onclick="toggleDropdown3()">ดูภาพตัวอย่างขั้นตอน ⬇</button>
+
+  <!-- เนื้อหา dropdown (หลายรูป) -->
+  <div class="dropdown-content" id="dropdown3">
+    <div class="image-gallery">
+      <img src="image/u ei ah.gif" alt="ไปร้าน" class="dropdown-image">
+      <img src="image/u ei ah.gif" alt="รับอาหาร" class="dropdown-image">
+      <img src="image/u ei ah.gif" alt="ส่งลูกค้า" class="dropdown-image">
+    </div>
+  </div>
+
+  <h2>🚕 ขั้นตอนการส่งผู้โดยสาร <div style="color: #ff0000;">ไม่แนะนำให้ผู้มีกระเป๋าด้านหลังรับลูกค้าเนื่องจากสร้างความรำคาญให้ลูกค้า</div> </h2>
+  <ul>
+    <li>รับงาน ➝ ไปรับลูกค้า ➝ เดินทาง ➝ ส่งลูกค้า ➝ กดส่งสำเร็จ ➝ รับงานใหม่</li>
+  </ul>
+
+     <!-- ปุ่ม dropdown -->
+  <button class="dropdown-btn" onclick="toggleDropdown4()">ดูภาพตัวอย่างขั้นตอน ⬇</button>
+
+  <!-- เนื้อหา dropdown (หลายรูป) -->
+  <div class="dropdown-content" id="dropdown4">
+    <div class="image-gallery">
+      <img src="image/u ei ah.gif" alt="ไปร้าน" class="dropdown-image">
+      <img src="image/u ei ah.gif" alt="รับอาหาร" class="dropdown-image">
+      <img src="image/u ei ah.gif" alt="ส่งลูกค้า" class="dropdown-image">
+    </div>
+  </div>
+
+
+
+  <h2>💰 รายได้ ในกรุงเทพมหานคร</h2>
+  <ul>
+    <li>อาหาร เฉลี่ยขั้นต่ำ 29 บาท/1 ออเดอร์</li>
+    <li>พัสดุ ขึ้นอยู่กับระยะทาง</li>
+    <li>Mart 29-33บาท/รอบ หรือขึ้นหรือกับระยะทาง</li>
+    <li>ผู้โดยสาร รายได้ ขึ้นอยู่กับระยะทางและการจราจร</li>
+  </ul>
+
+  <h2>🔒 การสแกนหน้ายืนยันตัวตน</h2>
+  <div class="highlight">
+    การสแกนหน้ายืนยันตัวตนมีไว้เพื่อป้องกันการเช่าไอดีมาวิ่งและความปลอดภัยของลูกค้า ซึ่งเป็นกฎระเบียบของระบบ หากฝ่าฝืนอาจโดนระงับบัญชีชั่วคราวหรือถาวร
+  </div>
+
+
+    <h2>📉 สรุปการหักรายได้ของ LINE MAN Rider</h2>
+  <ul>
+    <li>🧾 <strong>ค่าธรรมเนียมระบบ (Platform Fee):</strong> หัก 10% จากรายได้ต่อเที่ยว</li>
+    <li>📄 <strong>ภาษี ณ ที่จ่าย (หัก ณ ที่จ่าย):</strong> หัก 3% จากรายได้หลังหักค่าธรรมเนียมแล้ว</li>
+    <li>💳 <strong>ค่าธรรมเนียมถอนเงิน (ถ้ามี):</strong> ถอนเงินเข้าบัญชีบางธนาคาร อาจมีค่าธรรมเนียม (ขึ้นกับรอบและธนาคาร)</li>
+  </ul>
+
+  <h3>🧮 ตัวอย่างการคำนวณ (ส่งอาหาร 100 บาท/เที่ยว)</h3>
+  <ul>
+    <li>รายได้จากลูกค้า: 100 บาท</li>
+    <li>หักค่าระบบ 10%: 100 - 10 = 90 บาท</li>
+    <li>หักภาษี 3% จาก 90: 90 - 2.70 = 87.30 บาท</li>
+  </ul>
+
+</div>
+
+
+ <footer class="footer-full">
+  <div class="footer-content">
+    <p>ติดต่อเรา: RiderNews support</p>
+    <p>โทร: 02-222-2345 | อีเมล: RiderNews@gmail.com</p>
+    <p>© 2025 RiderNews support Thailand</p>
+  </div>
+</footer>
+
+
+  <!-- ... -->
+  <!-- ...JS -->
+  <script src="scriptคู่มือ.js"></script>
+
+
+</body>
+</html>
